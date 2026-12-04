@@ -16,7 +16,7 @@
 ### ₊˚⊹ ᰔ About Me
 
 - 🌸 **Background:** Cybersecurity Engineering student at Universidad Politécnica de Yucatán (UPY) and *Cybersecurity Intern* focused on technical assurance, audit evidence automation, and cloud defense.
-- ☁️ **Community & Leadership:** Group Leader of the **AWS Student Builder Group (UPY)**, administrador of **Purple Hat Coders**, and *2026 TIDE Fellow*.
+- ☁️ **Community & Leadership:** Group Leader of the **AWS Student Builder Group (UPY)**, administrator of **Purple Hat Coders**, and *2026 TIDE Fellow*.
 - 🛡️ **Technical Interests:** Threat detection & response (SIEM/SOAR), AWS cloud security, *AI Safety*, and governance frameworks (ISO/IEC 27001 & 42001).
 - 🎨 **Beyond the Terminal:** Traditional drawing, gardening, Sudoku puzzles, and ricing my Arch Linux desktop.
 
