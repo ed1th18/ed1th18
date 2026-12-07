@@ -45,7 +45,7 @@
 ---
 
 ### ˚₊· ͟͟͞͞➳❥ Featured Project
-- 🌷 **[Virtualized Home SOC Lab](https://github.com/YOUR_GITHUB_USERNAME/SOC_REPO_NAME):** End-to-end intrusion detection and monitoring lab integrating **OPNsense**, **Suricata IDS**, **Wazuh**, and **Kali Linux** with custom detection rules and documented telemetry.
+- 🌷 **[Virtualized Home SOC Lab](https://github.com/ed1th18/home-soc-lab-opnsense-wazuh):** End-to-end intrusion detection and monitoring lab integrating **OPNsense**, **Suricata IDS**, **Wazuh**, and **Kali Linux** with custom detection rules and documented telemetry.
 
 <br/>
 
